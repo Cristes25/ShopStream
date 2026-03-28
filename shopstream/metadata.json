@@ -1,0 +1,5 @@
+{
+  "name": "ShopStream",
+  "description": "An event-driven e-commerce processing system demonstrating microservices decoupling using a message broker pattern.",
+  "requestFramePermissions": []
+}
